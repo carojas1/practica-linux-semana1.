@@ -1,0 +1,14 @@
+Informe de Práctica: Comandos Linux
+Estudiante: Christian Andres Rojas Benavides
+Carrera: Desarrollo de Software
+
+1. Fundamentación Teórica (APA)
+Según Shotts (2019), la shell de Linux permite gestionar archivos de forma eficiente. El uso de comandos como mkdir para carpetas y > para redireccionar datos es esencial para cualquier desarrollador de software.
+
+Referencia: Shotts, W. (2019). The Linux Command Line. No Starch Press.
+
+2. Desarrollo de la práctica
+Se creó la carpeta proyecto_comandos, se manipuló el archivo notas.txt y se usaron comandos de copia y eliminación.
+
+3. Conclusiones
+Aprendí la diferencia entre sobrescribir y anexar información en archivos de texto.

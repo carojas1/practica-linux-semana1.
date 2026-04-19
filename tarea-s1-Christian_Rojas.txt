@@ -1,0 +1,154 @@
+    1  cd documents
+    2  cd mi-vida
+    3  cd mi-vida
+    4  ls
+    5  cd documentos
+    6  /c/Users/ACER/OneDrive/Documentos/mi-vida /c/Users/ACER/OneDrive/Documentos/function
+    7  cd "C:/Users/ACER/OneDrive/Documentos/mi-vida /c/Users/ACER/OneDrive/Documentos/function~
+    8  cd "C:/Users/ACER/OneDrive/Documentos/mi-vida /c/Users/ACER/OneDrive/Documentos/function"
+    9  ls
+   10  cd "C:\Users\ACER\OneDrive\Documentos\mi-vida"
+   11  cd C:\Users\ACER\OneDrive\Documentos\mi-vidC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vida
+   12  cd C:\Users\ACER\OneDrive\Documentos\mi-vidC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vidaC:\Users\ACER\OneDrive\Documentos\mi-vida
+   13  ¿im09u~ny8b9mi0,.ñ{
+   14  :o,i_Ñ nimo y6fguhijokpl´+}
+   15  cd "C:\Users\ACER\OneDrive\Documentos\mi-vida"
+   16  ls -a
+   17  cd historia
+   18   ls
+   19  git add .
+   20  git status 
+   21  git status 
+   22  git add .
+   23  git status
+   24  git commit -m "mi-vida"
+   25  git commit -m "Mis primeras historias"
+   26  git commit -m "Mis primeras historias"
+   27  cd "C:\Users\ACER\OneDrive\Documentos\Candidatos 2025"
+   28  git init
+   29  git add index.html
+   30  git commit -m "Estructura del archivo principal"
+   31  ls -a
+   32  cd "C:\Users\ACER\OneDrive\Documentos\Candidatos"
+   33  git add home.html
+   34  git commit
+   35  cd "C:\Users\ACER\OneDrive\Documentos\Candidatos"
+   36  git add .
+   37  git add home.html
+   38  git commit "pagina Principal"
+   39  git commit -m "pagina principal"
+   40  git add home.html
+   41  git commit -m "candidatos electos"
+   42  git add candidato1.html
+   43  git commit -m "Daniel Noboa"
+   44  git push
+   45  git add candidato2.html
+   46  git commit -m "segundo candidato"
+   47  git push
+   48  git add candidato3.html
+   49  git commit -m "tercer candidato"
+   50  git push
+   51  git log
+   52  cd "C:\Users\ACER\OneDrive\Documentos\Candidatos final"
+   53  git init
+   54  git add welcome.html
+   55  git commit "ingreso de pagina"
+   56  git commit -m "ingreso de pagina"
+   57  git push
+   58  git add welcome.html
+   59  git commit -m "candidatos propuestos"
+   60  git push
+   61  git add candidatos1.html
+   62  git commit -m "Daniel Noboa"
+   63  git push
+   64  git add candidatos2.html
+   65  git commit -m "luisa Gonzales"
+   66  git push 
+   67  git add candidatos3.html
+   68  git commit -m "leonidas Iza"
+   69  git push 
+   70  git log
+   71  cd "C:\Users\ACER\OneDrive\Documentos\Candidatos"
+   72  git init
+   73  git log
+   74  git log 
+   75  cd "C:\Users\ACER\OneDrive\Documentos\auth"
+   76  git init
+   77  git add auth
+   78  git add auth
+   79  git add
+   80  git commit -m "pantalla de login"
+   81  git add index.html
+   82  git commit -m "pantalla de inicio"
+   83  git push
+   84  git add index.html
+   85  git commit -m "Segunda parte"
+   86  git push
+   87  git add index.html
+   88  git commit -m "final"
+   89  git push
+   90  git log
+   91  cd "C:\Users\ACER\OneDrive\Documentos\Auth-"
+   92  git init
+   93  git add index.html
+   94  git commit -m "primera parte"
+   95  git add index.html
+   96  git commit -m "segunda parte"
+   97  git push
+   98  git add index.html
+   99  git commit -m "tercera parte"
+  100  git commit -m "tercera parte"
+  101  git commit -m "Tercera Parte"
+  102  git commit -a
+  103  cd "C:\Users\ACER\OneDrive\Documentos\Auth-"
+  104  git log
+  105  git commit -m "tercera parte"
+  106  git log
+  107  rm -f .git/index.lock
+  108  git commit -m "tercera parte"
+  109  git add index.html
+  110  git commit -m "tercera parte"
+  111  git push
+  112  git log
+  113  git add index.html
+  114  git commit -m "cuarta parte"
+  115  git push
+  116  git log 
+  117  [200~(END)
+  118  (END)
+  119  (END)
+  120  git remote add origin https://github.com/AndresRojas2006/-Recovery-TEC---en-desarrollo-.git
+  121  git branch -M main
+  122  git push -u origin main
+  123  mkdir proyecto_comandos
+  124  cd proyecto_comandos
+  125  mkdir documentos imagenes scripts
+  126  mkdir proyecto_comandos
+  127  cd proyecto_comandos~
+  128  cd proyecto_comandos
+  129  mkdir documentos imagenes script
+  130  ls
+  131  cd documentos
+  132  nano notas.txt
+  133  cat notas.txt > resumen.txt
+  134  echo "Añadiendo una línea extra al resumen" >> resumen.txt
+  135  cp notas.txt ../scripts/backup_notas.txt
+  136  mv ../scripts/backup_notas.txt ../imagenes/
+  137  rm ../imagenes/backup_notas.txt
+  138  rmdir ../imagenes
+  139  cd ..
+  140  mkdir -p documentos imagenes scripts
+  141  cd documentos
+  142  cp notas.txt ../scripts/backup_notas.txt
+  143  mv ../scripts/backup_notas.txt ../imagenes/
+  144  rm ../imagenes/backup_notas.txt
+  145  rmdir ../imagenes
+  146  [200~cd ..
+  147  history > tarea-s1-Christian_Rojas.txt
+  148  [200~
+  149  cd documentos
+  150  ACER@Andres MINGW64 ~/proyecto_comandos/documentos
+  151  ls -lh
+  152  cd proyecto_comandos
+  153  ls -lh
+  154  history > tarea-s1-Christian_Rojas.txt
